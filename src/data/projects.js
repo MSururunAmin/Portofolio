@@ -16,7 +16,7 @@ export const projects = [
     thumbnail: "skin",
     status: "Proyek Lokal",
     demoUrl: "",
-    sourceUrl: "",
+    sourceUrl: "https://github.com/MSururunAmin/skin-classification",
     localUrl: "http://localhost:3000",
     purpose:
       "Membantu pengguna mengenali kemungkinan kondisi kulit melalui klasifikasi gambar dan menyajikan informasi yang mudah dipahami.",
@@ -42,7 +42,7 @@ export const projects = [
     thumbnail: "market",
     status: "Proyek Lokal",
     demoUrl: "",
-    sourceUrl: "",
+    sourceUrl: "https://github.com/MSururunAmin/UMKM",
     localUrl: "http://localhost:3001",
     purpose:
       "Menjadi sarana digital bagi UMKM untuk mengelola katalog, toko, pesanan, dan pembayaran dalam satu platform.",
@@ -68,7 +68,7 @@ export const projects = [
     thumbnail: "furniture",
     status: "Proyek Lokal",
     demoUrl: "",
-    sourceUrl: "",
+    sourceUrl: "https://github.com/MSururunAmin/Furniture",
     localUrl: "http://localhost:3002",
     purpose:
       "Menampilkan katalog furnitur secara profesional sekaligus menyediakan pengelolaan konten untuk administrator.",
@@ -94,7 +94,7 @@ export const projects = [
     thumbnail: "design",
     status: "Demo Tersedia",
     demoUrl: "https://desain-rumah-inky.vercel.app/",
-    sourceUrl: "",
+    sourceUrl: "https://github.com/MSururunAmin/DesainRumah",
     purpose:
       "Membantu pengunjung mendapatkan inspirasi dan berkonsultasi untuk mewujudkan desain rumah yang sesuai.",
     features: [

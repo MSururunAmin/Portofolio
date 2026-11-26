@@ -91,17 +91,30 @@ export default function ProjectsSection() {
                     >
                       Lihat Detail <ArrowUpRight size={15} />
                     </button>
-                    {project.demoUrl && (
-                      <a
-                        href={project.demoUrl}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="demo-link"
-                        aria-label={`Buka demo ${project.name} di tab baru`}
-                      >
-                        Lihat Demo <ArrowUpRight size={14} aria-hidden="true" />
-                      </a>
-                    )}
+                    <div className="flex items-center gap-4">
+                      {project.sourceUrl && (
+                        <a
+                          href={project.sourceUrl}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="demo-link"
+                          aria-label={`Buka repositori GitHub ${project.name} di tab baru`}
+                        >
+                          GitHub <ArrowUpRight size={14} aria-hidden="true" />
+                        </a>
+                      )}
+                      {project.demoUrl && (
+                        <a
+                          href={project.demoUrl}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="demo-link"
+                          aria-label={`Buka demo ${project.name} di tab baru`}
+                        >
+                          Lihat Demo <ArrowUpRight size={14} aria-hidden="true" />
+                        </a>
+                      )}
+                    </div>
                   </div>
                 </div>
               </motion.article>
