@@ -114,7 +114,7 @@ export const projects = [
     thumbnail: "diskominfo",
     status: "Proyek Lokal",
     demoUrl: "",
-    sourceUrl: "",
+    sourceUrl: "https://github.com/MSururunAmin/magang_kominfo",
     purpose:
       "Memudahkan pengguna mengajukan kebutuhan teknologi informasi dan memantau proses permohonan melalui satu layanan.",
     features: [
