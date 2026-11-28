@@ -1,8 +1,8 @@
 export const projects = [
   {
-    id: "skinscanai",
-    name: "SkinScanAI",
-    category: "AI / Aplikasi Web",
+    id: "skinscan",
+    name: "SkinScan",
+    category: "Aplikasi Mobile dan Web",
     description:
       "Sistem klasifikasi penyakit kulit menggunakan model CNN ResNet50 dengan teknik penyesuaian lanjutan.",
     technologies: [
